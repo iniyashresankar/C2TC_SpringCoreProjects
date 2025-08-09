@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="Iniya" class="DependencyInjection.Stud">
+	 <property name="sid" value="101"/>
+	 <property name="sname" value="Iniya"/>
+	 <property name="city" value="Chennai"/>
+</bean>
+
+<bean id="Shaf" class="DependencyInjection.Stud">
+	 <property name="sid" value="102"/>
+	 <property name="sname" value="Shaf"/>
+	 <property name="city" value="Pune"/>
+</bean>
+
+<bean id="Madesh" class="DependencyInjection.Stud1">
+	 <constructor-arg name="sid" value="103"/>
+	 <constructor-arg name="sname" value="Madesh"/>
+	 <constructor-arg name="city" value="France"/>
+</bean>
+
+<bean id="Varshan" class="DependencyInjection.Stud1">
+	 <constructor-arg name="sid" value="104"/>
+	 <constructor-arg name="sname" value="Varshan"/>
+</bean>
+
+
+
+
+</beans>
